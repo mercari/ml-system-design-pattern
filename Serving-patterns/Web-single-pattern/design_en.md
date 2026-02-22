@@ -13,7 +13,7 @@ To build your model into a web server, you can adopt either [model-in-image patt
 
 ## Pros
 - Able to use one programming language, such as Python, for the web server, preprocess and inference.
-- Easy to manage because of it's simplicity.
+- Easy to manage because of its simplicity.
 - Easier troubleshooting.
 - Minimal time-to-productionize post model training.
 - It is usually suggested to start your production architecture with deploying your models in the web single pattern in a synchronous fashion.
