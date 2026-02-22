@@ -56,7 +56,7 @@ The serving patterns are a series of system designs for using machine learning m
  
 - [Serving template pattern](./Serving-patterns/Serving-template-pattern/design_en.md)
 
-- Edge prediction pattern: To do
+- [Edge prediction pattern](./Serving-patterns/Edge-prediction-pattern/design_en.md)
 
 - [Antipatterns](./Serving-patterns/Anti-patterns/README.md)
 
